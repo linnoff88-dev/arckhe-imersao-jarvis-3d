@@ -1,6 +1,6 @@
 Rodada 5: crie a página "Como este evento foi feito". Leia `AGENTS.md`, `processo/BRIEFING.md`, `processo/dados.json`, `processo/revisoes/*.md`, `processo/rodadas/*/prompt.md`, `processo/rodadas/*/resposta.md`, `README.md`, `~/projetos/ARCKHÉ-design/DESIGN.md` (seções 1 e 2) e `~/projetos/ARCKHÉ-design/regras/texto.md`.
 
-Crie `processo/index.html` e `processo/processo.css`. Use JavaScript em `processo/processo.js`, sem biblioteca. Mesmo visual do evento: tokens em `:root`, Sora e Inter, fundo `#0c0c10`, acento `#FACC15`.
+Crie `processo/index.html` e `processo/processo.css`. Use JavaScript em `processo/processo.js`, sem biblioteca. Mesmo visual do evento: tokens em `:root`, Sora e Inter, fundo `#0a0a14`, acento `#FACC15`.
 
 A página mostra, nesta ordem:
 1. **Abertura.** Título em "você", dizendo o que a pessoa vê aqui: como uma página de cursos virou um evento 3D, com cada pedido feito ao Codex. Botêo "Entrar no evento" para `../index.html`.

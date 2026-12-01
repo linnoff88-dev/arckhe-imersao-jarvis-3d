@@ -7,7 +7,7 @@ function tela(p) {
   c.width=1024; c.height=512;
   const ctx=c.getContext('2d');
   ctx.fillStyle='#17181b'; ctx.fillRect(0,0,c.width,c.height);
-  ctx.fillStyle='#facc15';ctx.font='700 104px Sora, sans-serif';
+  ctx.fillStyle='#6c67bd';ctx.font='700 104px Sora, sans-serif';
   ctx.fillText(String(p.numero).padStart(2,'0'),42,115);
   ctx.fillRect(210,80,772,5);
   const palavras=p.titulo.split(' ');

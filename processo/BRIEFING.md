@@ -35,7 +35,7 @@ O visitante entra em um **hangar de montagem**. No centro está um robô humanoi
 - Fonte de jogo, neon azul, emoji no meio do texto, letra de leitura menor que 14 px.
 
 ## Design
-Linha 2 de `~/projetos/ARCKHÉ-design/DESIGN.md`: fundo `#0c0c10`, cartêo `#16161e`, borda `#272730`, texto `#e9e9ee`, secundário `#9a9aa6`, acento `#FACC15`, botêo com letra `#1a1206`, raio 10 e 14 px, títulos Sora, corpo Inter, cor só por variável CSS. Logo: `marca/logo-ARCKHÉ-club-horizontal.png` em lugar largo ou `marca/logo-ARCKHÉ-club-quadrado.png` em lugar pequeno, nunca os dois juntos.
+Linha 2 de `~/projetos/ARCKHÉ-design/DESIGN.md`: fundo `#0a0a14`, cartêo `#1a1a2e`, borda `#26263a`, texto `#e8e6e0`, secundário `#9a97a8`, acento `#FACC15`, botêo com letra `#1a1206`, raio 10 e 14 px, títulos Sora, corpo Inter, cor só por variável CSS. Logo: `marca/logo-ARCKHÉ-club-horizontal.png` em lugar largo ou `marca/logo-ARCKHÉ-club-quadrado.png` em lugar pequeno, nunca os dois juntos.
 
 ## Acessibilidade e desempenho
 Teclado em todo painel, foco visível, `aria-label` nos controles, `prefers-reduced-motion` respeitado, nada de rolagem horizontal, `devicePixelRatio` limitado a 2, geometria leve e sem modelos externos.

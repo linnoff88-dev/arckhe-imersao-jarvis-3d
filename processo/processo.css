@@ -1,8 +1,8 @@
 @font-face{font-family:Sora;src:url(fontes/Sora.woff2) format("woff2");font-display:swap;font-weight:100 900}
 @font-face{font-family:Inter;src:url(fontes/Inter.woff2) format("woff2");font-display:swap;font-weight:100 900}
 :root{
-  color-scheme:dark;--bg:#0c0c10;--card:#16161e;--line:#272730;--text:#e9e9ee;
-  --muted:#9a9aa6;--accent:#FACC15;--ink:#1a1206;--title:Sora,Arial,sans-serif;--body:Inter,Arial,sans-serif
+  color-scheme:dark;--bg:#0a0a14;--card:#1a1a2e;--line:#26263a;--text:#e8e6e0;
+  --muted:#9a97a8;--accent:#6C67BD;--ink:#0a0a14;--title:Sora,Arial,sans-serif;--body:Inter,Arial,sans-serif
 }
 *{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--text);font:16px/1.62 var(--body);overflow-wrap:anywhere}

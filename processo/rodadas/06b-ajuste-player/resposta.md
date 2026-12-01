@@ -1,4 +1,4 @@
-Corrigi o tamanho do player em [src/estilo.css](/home/nmaldaner/projetos/imersao-jarvis-3d/src/estilo.css:121). O contêiner acompanha o retângulo projetado do telêo, com fundo preto e `overflow: hidden`. O iframe fica centralizado. Vídeos 16:9 usam a maior dimensêo que cabe nos dois eixos. Shorts usam toda a altura, com largura proporcional a 9:16. O botêo “Parar vídeo” continua sobreposto no canto superior direito.
+Corrigi o tamanho do player em [src/estilo.css](/home/nmaldaner/projetos/arckhe-imersao-jarvis-3d/src/estilo.css:121). O contêiner acompanha o retângulo projetado do telêo, com fundo preto e `overflow: hidden`. O iframe fica centralizado. Vídeos 16:9 usam a maior dimensêo que cabe nos dois eixos. Shorts usam toda a altura, com largura proporcional a 9:16. O botêo “Parar vídeo” continua sobreposto no canto superior direito.
 
 `estado().videoTelao.player` já lia o retângulo real do iframe com `getBoundingClientRect()`. A correçêo exigiu apenas CSS.
 
