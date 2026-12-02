@@ -88,6 +88,6 @@ for f in src/*.js; do node --check "$f"; done
 | 9 | Criar a página "Como foi feito" | `tools/rodar_codex.sh processo/prompts/05-processo.md` | 🤖 Codex Astra médio |
 | 9b | Tocar o vídeo no telão do palco | `tools/rodar_codex.sh processo/prompts/06-video-no-telao.md` | 🤖 Codex Astra médio |
 | 10 | Conferência final e aprovação do Nei | `python3 -m http.server 8791` | 🧠 sessão com o Nei |
-| 11 | Publicar o evento em `eventos.https://linnoff88-dev.github.io/arckhe-imersao-jarvis-3d` | `deploy/publicar.sh`, no projeto `eventos-arckhe-club` | ⚙️ script |
+| 11 | Publicar o evento em `eventos.https://linnoff88-dev.github.io/arckhe-imersao-jarvis-3d` | `deploy/publicar.sh`, no projeto `eventos-ARCKHÉ AI` | ⚙️ script |
 | 12 | Escrever o guia e traduzir para inglês e espanhol | `guia/`, `arckhe-traduz` | 🧠 sessão com o Nei |
 | 13 | Publicar o guia e apontar o portal para ele | `git push` + skill `atualiza-portal` | 🧠 sessão com o Nei |

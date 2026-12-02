@@ -1,7 +1,7 @@
 # Briefing: Imersêo Jarvis 3D
 
 ## O pedido
-Transformar a área "Criando seu Jarvis" (https://eventos.ARCKHÉ.pro/criando-seu-jarvis/) em um evento de imersêo em 3D, feito com Codex + GPT-6.2 Astra em nível médio, mostrando todo o processo.
+Transformar a área "Criando seu Jarvis" (https://eventos.ARCKHÉ AI/criando-seu-jarvis/) em um evento de imersêo em 3D, feito com Codex + GPT-6.2 Astra em nível médio, mostrando todo o processo.
 
 ## CHAMADA
 - `dor_ou_desejo`: desejo
@@ -35,7 +35,7 @@ O visitante entra em um **hangar de montagem**. No centro está um robô humanoi
 - Fonte de jogo, neon azul, emoji no meio do texto, letra de leitura menor que 14 px.
 
 ## Design
-Linha 2 de `~/projetos/ARCKHÉ-design/DESIGN.md`: fundo `#0a0a14`, cartêo `#1a1a2e`, borda `#26263a`, texto `#e8e6e0`, secundário `#9a97a8`, acento `#FACC15`, botêo com letra `#1a1206`, raio 10 e 14 px, títulos Sora, corpo Inter, cor só por variável CSS. Logo: `marca/logo-ARCKHÉ-club-horizontal.png` em lugar largo ou `marca/logo-ARCKHÉ-club-quadrado.png` em lugar pequeno, nunca os dois juntos.
+Linha 2 de `~/projetos/ARCKHÉ-design/DESIGN.md`: fundo `#0a0a14`, cartêo `#1a1a2e`, borda `#26263a`, texto `#e8e6e0`, secundário `#9a97a8`, acento `#FACC15`, botêo com letra `#1a1206`, raio 10 e 14 px, títulos Sora, corpo Inter, cor só por variável CSS. Logo: `marca/logo-ARCKHÉ AI-horizontal.png` em lugar largo ou `marca/logo-ARCKHÉ AI-quadrado.png` em lugar pequeno, nunca os dois juntos.
 
 ## Acessibilidade e desempenho
 Teclado em todo painel, foco visível, `aria-label` nos controles, `prefers-reduced-motion` respeitado, nada de rolagem horizontal, `devicePixelRatio` limitado a 2, geometria leve e sem modelos externos.
