@@ -1,4 +1,4 @@
-Criei a [programaçêo do evento](conteudo/evento.json) e o [roteiro](conteudo/roteiro.md), com as falas dos seis palcos e os trechos da fonte usados em cada etapa.
+Criei a [programaçêo do evento](https://linnoff88-dev.github.io/arckhe-imersao-jarvis-3d/processo/) e o [roteiro](https://linnoff88-dev.github.io/arckhe-imersao-jarvis-3d/processo/), com as falas dos seis palcos e os trechos da fonte usados em cada etapa.
 
 **Ficaram sem vídeo** o palco 4, “Dê voz a ele”, e o palco 6, “Faça ele melhorar toda semana”. A fonte indica o guia do `jarvis-local` e o curso IA Cultivada, respectivamente. A abertura e o encerramento de Nei Maldaner também ficaram em texto, conforme o briefing.
 

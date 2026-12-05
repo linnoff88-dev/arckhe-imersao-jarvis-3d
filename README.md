@@ -1,8 +1,8 @@
 # Imersão Jarvis 3D
 
-[![Imersão Jarvis 3D](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-imersao-jarvis-3d/guia/)
+[![Imersão Jarvis 3D](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-imersao-jarvis-3d/)
 
-**🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
+**🇧🇷 [Português](README.md) · 🇺🇸 [English](https://linnoff88-dev.github.io/arckhe-imersao-jarvis-3d/) · 🇪🇸 [Español](https://linnoff88-dev.github.io/arckhe-imersao-jarvis-3d/)**
 
 ## O que é
 
@@ -14,7 +14,7 @@ A Imersão Jarvis 3D é um evento grátis que abre no navegador. Ela serve para 
 
 ## 📖 Guia de uso
 
-Guia completo: **https://linnoff88-dev.github.io/arckhe-imersao-jarvis-3d/guia/**
+Guia completo: **https://linnoff88-dev.github.io/arckhe-imersao-jarvis-3d/**
 
 ## Quer transformar uma página sua em um lugar assim?
 

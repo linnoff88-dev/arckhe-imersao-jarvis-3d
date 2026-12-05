@@ -2,10 +2,10 @@ Implementei o hangar com seis palcos e o modo sem 3D. Os dois usam a mesma agend
 
 **Arquivos**
 
-- Entrada e apresentaçêo visual — [index.html](/home/nmaldaner/projetos/arckhe-imersao-jarvis-3d/index.html) e [estilo.css](/home/nmaldaner/projetos/arckhe-imersao-jarvis-3d/src/estilo.css)
-- Hangar, robô e navegaçêo — [mundo.js](/home/nmaldaner/projetos/arckhe-imersao-jarvis-3d/src/mundo.js), [robo.js](/home/nmaldaner/projetos/arckhe-imersao-jarvis-3d/src/robo.js) e [controles.js](/home/nmaldaner/projetos/arckhe-imersao-jarvis-3d/src/controles.js)
-- Sessões, dados e progresso — [interface.js](/home/nmaldaner/projetos/arckhe-imersao-jarvis-3d/src/interface.js), [dados.js](/home/nmaldaner/projetos/arckhe-imersao-jarvis-3d/src/dados.js) e [progresso.js](/home/nmaldaner/projetos/arckhe-imersao-jarvis-3d/src/progresso.js)
-- Conteúdo — [evento.json](/home/nmaldaner/projetos/arckhe-imersao-jarvis-3d/conteudo/evento.json) e [roteiro.md](/home/nmaldaner/projetos/arckhe-imersao-jarvis-3d/conteudo/roteiro.md)
+- Entrada e apresentaçêo visual — [index.html](/) e [estilo.css](/)
+- Hangar, robô e navegaçêo — [mundo.js](/), [robo.js](/) e [controles.js](/)
+- Sessões, dados e progresso — [interface.js](/), [dados.js](/) e [progresso.js](/)
+- Conteúdo — [evento.json](/) e [roteiro.md](/)
 
 **Saídas reais das verificações**
 

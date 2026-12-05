@@ -1,4 +1,4 @@
-Criei a página [Como este evento foi feito](processo/index.html) e adicionei o link **Como foi feito** à agenda e ao fecho do evento.
+Criei a página [Como este evento foi feito](https://linnoff88-dev.github.io/arckhe-imersao-jarvis-3d/processo/) e adicionei o link **Como foi feito** à agenda e ao fecho do evento.
 
 A página carrega as métricas de `dados.json` e mostra cada pedido e resposta na íntegra. O registro atual contém cinco rodadas, até a 4b. A rodada 5 aparecerá quando o orquestrador acrescentá-la ao JSON.
 

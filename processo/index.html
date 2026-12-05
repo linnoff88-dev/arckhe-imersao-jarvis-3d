@@ -1,83 +1,73 @@
-<!doctype html>
-<html lang="pt-BR">
-<head>
-<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Como este evento foi feito · Imersêo Jarvis</title>
-  <link rel="stylesheet" href="processo.css">
-  <script defer src="processo.js"></script>
-<style>
-/* === ARCKHÉ Responsive === */
-@media (max-width: 768px) {
-    body { font-size: 15px; }
-    .wrap, .container, .maxw { padding: 0 1rem; }
-    h1 { font-size: 1.8rem; }
-    h2 { font-size: 1.4rem; }
-    h3 { font-size: 1.2rem; }
-    .grid, .cols { grid-template-columns: 1fr; }
-    .nav, .menu { flex-wrap: wrap; }
-    .btn, .cta { width: 100%; text-align: center; }
-    .hero, .banner { padding: 2rem 1rem; }
-    table { display: block; overflow-x: auto; }
-    pre { font-size: 0.8rem; overflow-x: auto; }
-    img, video { max-width: 100%; height: auto; }
-}
-@media (max-width: 480px) {
-    body { font-size: 14px; }
-    h1 { font-size: 1.5rem; }
-    h2 { font-size: 1.2rem; }
-    .grid, .cols { grid-template-columns: 1fr; }
-    .btn, .cta { padding: 0.7rem 1rem; }
-}
-@media (min-width: 1200px) {
-    .wrap, .container { max-width: 1100px; margin: 0 auto; }
-}
-/* Viewport meta (se não existir) */
-</style>
-</head>
-<body>
-<header><div class="barra"><a href="../index.html"><img src="../marca/logo-ARCKHÉ AI-horizontal.png" alt="ARCKHÉ AI — entrar no evento"></a><span>Imersêo Jarvis</span></div></header>
-<main>
-  <section class="abertura">
-    <div><h1>Você vê como uma página de cursos virou um <em>evento 3D.</em></h1>
-    <p>Acompanhe cada pedido feito ao Codex, leia a resposta e veja o que precisou mudar no hangar.</p>
-    <a class="botao" href="../index.html">Entrar no evento</a></div>
-    <img src="revisoes/capturas-r4b/02-hangar.png" alt="O hangar visto por quem entra, com o Jarvis entre os telões">
-  </section>
-  <section><h2>Resumo em números</h2>
-    <dl id="resumo" class="metricas"></dl>
-    <p>O custo equivalente serve para comparaçêo com os preços da API. O uso foi pela assinatura, sem cobrança por API.</p>
-    <p id="status" role="status">Carregando os registros…</p>
-    <noscript>Ative o JavaScript para consultar os números e as rodadas.</noscript>
-  </section>
-  <section id="linha"><h2>Linha do tempo</h2>
-    <div class="trilha" id="rodadas">
-      <article><h3>Fonte e briefing</h3>
-      <p>Na sessêo com Claude Code, Nei partiu dos materiais de “Criando seu Jarvis” e definiu o que aconteceria em cada palco. Ao concluir uma etapa, você veria uma peça encaixar no robô.</p>
-      <a href="../fonte/criando-seu-jarvis.html">Ver a página de cursos</a> · <a href="BRIEFING.md">Ler o briefing</a></article>
-    </div>
-  </section>
-  <section><h2>Antes e depois</h2>
-    <p>Compare a vista de quem entra no hangar. Abra uma captura para ver os detalhes.</p>
-    <div id="galeria" class="galeria"></div>
-  </section>
-  <section><h2>O que deu errado</h2>
-    <ul>
-      <li>O validador recusou links relativos de “Para ir além” que apareciam na fonte. A rodada seguinte passou a usar os endereços completos.</li>
-      <li>A área isolada do Codex bloqueou o servidor local e a abertura do Chromium. Foi preciso conferir a cena no navegador durante as revisões.</li>
-      <li>O painel escondia o encaixe da peça. Mais tarde, o acabamento fez o robô parecer pronto antes de você começar. As capturas ajudaram a identificar os dois problemas.</li>
-    </ul>
-  </section>
-  <section><h2>Refaça você</h2>
-    <ol>
-      <li>Escolha uma página de cursos e salve uma cópia. Liste o material de cada etapa.</li>
-      <li>Use o <a href="BRIEFING.md">briefing</a> para definir o que a pessoa faz e como você vai conferir o resultado.</li>
-      <li>Abra os pedidos na <a href="#linha">linha do tempo</a>. Adapte o primeiro ao seu conteúdo e confira a programaçêo antes de pedir o cenário.</li>
-      <li>Entre no evento pelo computador e pelo celular. Capture o que ficou difícil de usar e leve essa imagem ao próximo pedido.</li>
-    </ol>
-    <p class="pergunta">Qual parte do seu curso ganharia sentido se a pessoa pudesse montá-la com as próprias mêos?</p>
-    <p>os cursos e guias estêo grátis no ARCKHÉ AI, direto na internet</p>
-  </section>
-</main>
-</body></html>
+<!doctype html> <html lang="pt-BR"> <head> <script> (function () {
+    try {
+      var html = document.documentElement;
+      var DEF = { theme: 'papel', font: 'serif', fontScale: 100, lineWidth: 66 };
+      var p = clone(DEF);
+      function clone(o) { var r = {}; for (var x in o) r[x] = o[x]; return r; }
+      try {
+        var raw = localStorage.getItem('arckhe.prefs');
+        if (raw) {
+          var parsed = JSON.parse(raw);
+          if (parsed && typeof parsed === 'object') {
+            for (var k in DEF) if (parsed[k] != null) p[k] = parsed[k];
+          }
+        }
+      } catch (e) { p = clone(DEF); }
+      var THEMES = { 'papel': { attr: 'papel', cs: 'light' }, 'sepia': { attr: 'sepia', cs: 'light' }, 'escuro': { attr: 'escuro', cs: 'dark' }, 'dark': { attr: 'escuro', cs: 'dark' } };
+      var t = THEMES[p.theme] || THEMES['papel'];
+      html.setAttribute('data-theme', t.attr);
+      html.style.colorScheme = t.cs;
+      var font = (p.font === 'sans' || p.font === 'hyperlegible') ? p.font : 'serif';
+      html.setAttribute('data-font', font);
+      var s = html.style;
+      var scale = (+p.fontScale || 100);
+      s.setProperty('--fontscale', scale + '%');
+      html.setAttribute('data-fontscale', String(scale));
+      var lw = (+p.lineWidth || 66);
+      s.setProperty('--measure', lw + 'ch');
+      html.setAttribute('data-line-width', lw <= 62 ? 'estreito' : (lw >= 70 ? 'largo' : 'medio'));
+    } catch (err) {
+      try { document.documentElement.setAttribute('data-theme', 'papel'); document.documentElement.style.colorScheme = 'light'; } catch (e) {}
+    }
+  })(); </script> <link rel="icon" href="/capa/favicon.ico" type="image/x-icon"> <meta charset="utf-8"> <meta name="viewport" content="width=device-width,initial-scale=1"> <title>Como este evento foi feito · Imersão Jarvis</title> <link rel="stylesheet" href="processo.css"> <script defer="defer" src="processo.js"></script> <style>@media (max-width:768px){body{font-size:15px}.container,.maxw,.wrap{padding:0 1rem}h1{font-size:1.8rem}h2{font-size:1.4rem}h3{font-size:1.2rem}.cols,.grid{grid-template-columns:1fr}.menu,.nav{flex-wrap:wrap}.btn,.cta{width:100%;text-align:center}.banner,.hero{padding:2rem 1rem}table{display:block;overflow-x:auto}pre{font-size:.8rem;overflow-x:auto}img,video{max-width:100%;height:auto}}@media (max-width:480px){body{font-size:14px}h1{font-size:1.5rem}h2{font-size:1.2rem}.cols,.grid{grid-template-columns:1fr}.btn,.cta{padding:.7rem 1rem}}@media (min-width:1200px){.container,.wrap{max-width:1100px;margin:0 auto}}</style> </head> <body><div class="rc-panel" role="region" aria-label="Ajustes de leitura" translate="no"><div class="rc-group" role="group" aria-label="Tema"><button type="button" class="rc-btn" data-arckhe-set-theme="papel">Papel</button><button type="button" class="rc-btn" data-arckhe-set-theme="sepia">Sepia</button><button type="button" class="rc-btn" data-arckhe-set-theme="escuro">Escuro</button></div> <div class="rc-group" role="group" aria-label="Fonte"><button type="button" class="rc-btn" data-arckhe-set-font="serif">Serif</button><button type="button" class="rc-btn" data-arckhe-set-font="sans">Sans</button><button type="button" class="rc-btn" data-arckhe-set-font="hyperlegible" title="Atkinson Hyperlegible — legibilidade máxima">Aa↹</button></div> <div class="rc-group" role="group" aria-label="Tamanho do texto"><button type="button" class="rc-btn" data-arckhe-set-fontscale="100">A</button><button type="button" class="rc-btn" data-arckhe-set-fontscale="112">A+</button><button type="button" class="rc-btn" data-arckhe-set-fontscale="125">A++</button></div> <div class="rc-group" role="group" aria-label="Largura da linha"><button type="button" class="rc-btn" data-arckhe-set-linewidth="62">Estreito</button><button type="button" class="rc-btn" data-arckhe-set-linewidth="66">Medio</button><button type="button" class="rc-btn" data-arckhe-set-linewidth="70">Largo</button></div></div> <header><div class="barra"><a href="../index.html"><img src="../marca/logo-ARCKHÉ AI-horizontal.png" alt="ARCKHÉ AI — entrar no evento"></a><span>Imersão Jarvis</span></div></header> <main> <section class="abertura"> <div><h1>Você vê como uma página de cursos virou um <em>evento 3D.</em></h1> <p>Acompanhe cada pedido feito ao Codex, leia a resposta e veja o que precisou mudar no hangar.</p> <a class="botao" href="../index.html">Entrar no evento</a></div> <img src="revisoes/capturas-r4b/02-hangar.png" alt="O hangar visto por quem entra, com o Jarvis entre os telões"> </section> <section><h2>Resumo em números</h2> <dl id="resumo" class="metricas"></dl> <p>O custo equivalente serve para comparação com os preços da API. O uso foi pela assinatura, sem cobrança por API.</p> <p id="status" role="status">Carregando os registros…</p> <noscript>Ative o JavaScript para consultar os números e as rodadas.</noscript> </section> <section id="linha"><h2>Linha do tempo</h2> <div class="trilha" id="rodadas"> <article><h3>Fonte e briefing</h3> <p>Na sessão com Claude Code, Nei partiu dos materiais de “Criando seu Jarvis” e definiu o que aconteceria em cada palco. Ao concluir uma etapa, você veria uma peça encaixar no robô.</p> <a href="../fonte/criando-seu-jarvis.html">Ver a página de cursos</a> · <a href="BRIEFING.md">Ler o briefing</a></article> </div> </section> <section><h2>Antes e depois</h2> <p>Compare a vista de quem entra no hangar. Abra uma captura para ver os detalhes.</p> <div id="galeria" class="galeria"></div> </section> <section><h2>O que deu errado</h2> <ul> <li>O validador recusou links relativos de “Para ir além” que apareciam na fonte. A rodada seguinte passou a usar os endereços completos.</li> <li>A área isolada do Codex bloqueou o servidor local e a abertura do Chromium. Foi preciso conferir a cena no navegador durante as revisões.</li> <li>O painel escondia o encaixe da peça. Mais tarde, o acabamento fez o robô parecer pronto antes de você começar. As capturas ajudaram a identificar os dois problemas.</li> </ul> </section> <section><h2>Refaça você</h2> <ol> <li>Escolha uma página de cursos e salve uma cópia. Liste o material de cada etapa.</li> <li>Use o <a href="BRIEFING.md">briefing</a> para definir o que a pessoa faz e como você vai conferir o resultado.</li> <li>Abra os pedidos na <a href="#linha">linha do tempo</a>. Adapte o primeiro ao seu conteúdo e confira a programação antes de pedir o cenário.</li> <li>Entre no evento pelo computador e pelo celular. Capture o que ficou difícil de usar e leve essa imagem ao próximo pedido.</li> </ol> <p class="pergunta">Qual parte do seu curso ganharia sentido se a pessoa pudesse montá-la com as próprias mãos?</p> <p>os cursos e guias estão grátis no ARCKHÉ AI, direto na internet</p> </section> </main> <script> (function () {
+  try {
+    var DEF = { theme: 'papel', font: 'serif', fontScale: 100, lineWidth: 66 };
+    var p = {};
+    try { var raw = localStorage.getItem('arckhe.prefs');
+      if (raw) { var j = JSON.parse(raw); if (j && typeof j === 'object') p = j; } } catch (e) {}
+    var html = document.documentElement;
+    function set(k, v) { p[k] = v; try { localStorage.setItem('arckhe.prefs', JSON.stringify(p)); } catch (e) {} apply(); }
+    function apply() {
+      var t = p.theme || DEF.theme; if (t === 'dark') t = 'escuro';
+      var f = p.font || DEF.font; var s = p.fontScale || DEF.fontScale; var w = p.lineWidth || DEF.lineWidth;
+      html.setAttribute('data-theme', t);
+      try { html.style.colorScheme = (t === 'escuro') ? 'dark' : 'light'; } catch (e) {}
+      html.setAttribute('data-font', f);
+      html.setAttribute('data-fontscale', String(s));
+      html.setAttribute('data-line-width', String(w));
+      var sel = '[data-arckhe-set-theme],[data-arckhe-set-font],[data-arckhe-set-fontscale],[data-arckhe-set-linewidth]';
+      document.querySelectorAll(sel).forEach(function (b) {
+        var key, val;
+        if (b.hasAttribute('data-arckhe-set-theme')) { key = 'theme'; val = b.getAttribute('data-arckhe-set-theme'); }
+        else if (b.hasAttribute('data-arckhe-set-font')) { key = 'font'; val = b.getAttribute('data-arckhe-set-font'); }
+        else if (b.hasAttribute('data-arckhe-set-fontscale')) { key = 'fontScale'; val = b.getAttribute('data-arckhe-set-fontscale'); }
+        else { key = 'lineWidth'; val = b.getAttribute('data-arckhe-set-linewidth'); }
+        var cur = p[key] != null ? String(p[key]) : String(DEF[key]);
+        if (key === 'theme' && cur === 'dark') cur = 'escuro';
+        var on = cur === String(val);
+        b.setAttribute('aria-pressed', on ? 'true' : 'false');
+        b.classList.toggle('is-active', on);
+      });
+    }
+    document.addEventListener('click', function (e) {
+      var b = e.target.closest('[data-arckhe-set-theme],[data-arckhe-set-font],[data-arckhe-set-fontscale],[data-arckhe-set-linewidth]');
+      if (!b) return;
+      if (b.hasAttribute('data-arckhe-set-theme')) set('theme', b.getAttribute('data-arckhe-set-theme'));
+      else if (b.hasAttribute('data-arckhe-set-font')) set('font', b.getAttribute('data-arckhe-set-font'));
+      else if (b.hasAttribute('data-arckhe-set-fontscale')) set('fontScale', +b.getAttribute('data-arckhe-set-fontscale'));
+      else set('lineWidth', +b.getAttribute('data-arckhe-set-linewidth'));
+    });
+    apply();
+  } catch (err) {}
+})(); </script>
+</body></html> 
