@@ -8,8 +8,8 @@
 
 A Imersão Jarvis 3D é um evento grátis que abre no navegador. Ela serve para quem usa IA todo dia e queria um assistente só seu, aqui chamado de Jarvis. Você percorre 6 etapas em um hangar, um galpão virtual em 3D. Cada etapa traz vídeo ou material, uma tarefa e um sinal claro de que ficou pronta. O caminho leva a um assistente que lembra de você e pede o seu OK antes de uma ação de risco. Você visita o evento pelo computador ou pelo celular, e as tarefas de montagem são feitas no computador.
 
-- **Entrar no evento:** https://eventos.https://linnoff88-dev.github.io/arckhe-imersao-jarvis-3d/arckhe-imersao-jarvis-3d/
-- **Como foi feito:** https://eventos.https://linnoff88-dev.github.io/arckhe-imersao-jarvis-3d/arckhe-imersao-jarvis-3d/processo/
+- **Entrar no evento:** https://linnoff88-dev.github.io/arckhe-imersao-jarvis-3d/
+- **Como foi feito:** https://linnoff88-dev.github.io/arckhe-imersao-jarvis-3d/processo/
 - **🎬 Vídeo:** https://www.youtube.com/watch?v=zH75hEE2pzE
 
 ## 📖 Guia de uso
@@ -21,7 +21,7 @@ Guia completo: **https://linnoff88-dev.github.io/arckhe-imersao-jarvis-3d/**
 Abra o Claude Code ou o Codex na pasta do seu projeto e cole este pedido:
 
 ```text
-Leia o projeto "Imersão Jarvis 3D" em https://github.com/linnoff88-dev/arckhe-imersao-jarvis-3d (comece pelo README) e veja o processo em https://eventos.https://linnoff88-dev.github.io/arckhe-imersao-jarvis-3d/arckhe-imersao-jarvis-3d/processo/.
+Leia o projeto "Imersão Jarvis 3D" em https://github.com/linnoff88-dev/arckhe-imersao-jarvis-3d (comece pelo README) e veja o processo em https://linnoff88-dev.github.io/arckhe-imersao-jarvis-3d/processo/
 Use esse projeto só como referência. Depois olhe a minha página neste projeto e me responda em português simples:
 1. O que aqui poderia virar etapas, com material, tarefa e um sinal claro de "pronto"?
 2. O que a pessoa veria avançar a cada etapa?
@@ -88,6 +88,6 @@ for f in src/*.js; do node --check "$f"; done
 | 9 | Criar a página "Como foi feito" | `tools/rodar_codex.sh processo/prompts/05-processo.md` | 🤖 Codex Astra médio |
 | 9b | Tocar o vídeo no telão do palco | `tools/rodar_codex.sh processo/prompts/06-video-no-telao.md` | 🤖 Codex Astra médio |
 | 10 | Conferência final e aprovação do Nei | `python3 -m http.server 8791` | 🧠 sessão com o Nei |
-| 11 | Publicar o evento em `eventos.https://linnoff88-dev.github.io/arckhe-imersao-jarvis-3d` | `deploy/publicar.sh`, no projeto `eventos-ARCKHÉ AI` | ⚙️ script |
+| 11 | Publicar o evento em `eventos.https://linnoff88-dev.github.io/arckhe-imersao-jarvis-3d/ | `deploy/publicar.sh`, no projeto `eventos-ARCKHÉ AI` | ⚙️ script |
 | 12 | Escrever o guia e traduzir para inglês e espanhol | `guia/`, `arckhe-traduz` | 🧠 sessão com o Nei |
 | 13 | Publicar o guia e apontar o portal para ele | `git push` + skill `atualiza-portal` | 🧠 sessão com o Nei |
